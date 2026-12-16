@@ -15,7 +15,7 @@
     "conventional-changelog-angular": "5.0.13",
     "conventional-commits-parser": "3.2.4",
     "md5-file": "5.0.0",
-    "semver": "7.6.0"
+    "semver": "7.8.6"
   },
   "devDependencies": {
     "@octokit/types": "12.6.0",
